@@ -1,0 +1,9 @@
+{
+  "name": "IrtokarkkiTutka",
+  "short_name": "KarkkiTutka",
+  "description": "Löydä halvimmat irtokarkit Suomesta reaaliajassa",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#db2777"
+}
